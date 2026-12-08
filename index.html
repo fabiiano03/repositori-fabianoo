@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fabiano Putra Pratama | Junior Web Developer</title>
+  <meta name="description" content="Portofolio Fabiano Putra Pratama, siswa TKJ SMKN 1 Blitar yang berfokus pada web responsif dan jaringan komputer.">
+  <meta name="author" content="Fabiano Putra Pratama">
+  <meta name="theme-color" content="#060606">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- Open Graph & Twitter (ganti URL setelah situs online) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Fabiano Putra Pratama | Junior Web Developer">
+  <meta property="og:description" content="Siswa TKJ SMKN 1 Blitar yang membangun web responsif dengan dasar jaringan komputer.">
+  <meta property="og:image" content="img/image.png">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23060606' stroke='%23d4af37' stroke-width='2'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='%23d4af37' font-family='Georgia,serif'%3EF%3C/text%3E%3C/svg%3E">
+
+  <!-- Terapkan tema sebelum halaman digambar agar tidak berkedip -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('tema');
+        if (t !== 'light' && t !== 'dark') t = 'dark';
+        document.documentElement.setAttribute('data-bs-theme', t);
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.content = t === 'light' ? '#f7f3ea' : '#060606';
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Data terstruktur untuk mesin pencari -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fabiano Putra Pratama",
+    "jobTitle": "Junior Web Developer",
+    "description": "Siswa TKJ SMKN 1 Blitar yang berfokus membangun web responsif dan jaringan komputer.",
+    "affiliation": { "@type": "EducationalOrganization", "name": "SMKN 1 Blitar" }
+  }
+  </script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#sideNav" data-bs-offset="90">
+  <div class="progress-bar-top" id="progressBar" aria-hidden="true"></div>
+  <a class="visually-hidden-focusable skip-link" href="#konten">Lewati ke konten</a>
+
+  <!-- Bilah atas (HP) -->
+  <div class="topbar d-lg-none">
+    <a href="#tentang" class="brand">Fabiano Putra</a>
+    <div class="d-flex gap-2">
+      <button class="btn-icon theme-toggle" type="button" aria-label="Aktifkan mode siang"><i class="bi bi-sun-fill" aria-hidden="true"></i></button>
+      <button class="btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-label="Buka menu"><i class="bi bi-list fs-4" aria-hidden="true"></i></button>
+    </div>
+  </div>
+
+  <!-- Sidebar (menjadi menu geser di HP) -->
+  <aside class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-label="Navigasi utama">
+    <div class="offcanvas-header d-lg-none"><span class="brand">Menu</span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Tutup"></button></div>
+    <div class="offcanvas-body side-inner">
+      <div>
+        <img src="img/image.png" alt="Foto Fabiano Putra Pratama" class="avatar" width="84" height="84">
+        <p class="side-name">Fabiano Putra Pratama</p>
+        <p class="side-role">Junior Web Developer</p>
+        <nav id="sideNav" class="side-nav" aria-label="Bagian halaman">
+          <a class="nav-link" href="#tentang">Tentang</a>
+          <a class="nav-link" href="#pendidikan">Pendidikan</a>
+          <a class="nav-link" href="#keahlian">Keahlian</a>
+          <a class="nav-link" href="#piagam">Piagam</a>
+          <a class="nav-link" href="#proyek">Proyek</a>
+          <a class="nav-link" href="#kontak">Kontak</a>
+        </nav>
+      </div>
+      <div>
+        <!-- Ikon sosial: tampil otomatis jika tautannya diisi di script.js (CONFIG.links) -->
+        <div class="socials mb-3">
+          <a data-link="github" href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub" hidden><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a data-link="linkedin" href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" hidden><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a data-link="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" hidden><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a data-link="whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" hidden><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+        </div>
+        <div class="side-foot">
+          <span class="status"><i class="bi bi-circle-fill" aria-hidden="true"></i> Mode gelap>>>></span>
+          <button class="btn-icon theme-toggle d-none d-lg-grid" type="button" aria-label="Aktifkan mode siang"><i class="bi bi-sun-fill" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main id="konten" class="content">
+    <!-- Tentang -->
+    <section id="tentang" class="block">
+      <span class="eyebrow">Portofolio Fabiano</span>
+      <h1 class="headline">Membangun web yang rapi, dengan dasar <em>jaringan</em> yang kuat.</h1>
+      <div class="row g-3 mt-4">
+        <div class="col-md-7">
+          <div class="tile tile-lg h-100">
+            <p class="tile-label">Halo, saya Fabiano</p>
+            <p class="tile-text">Siswa TKJ di SMKN 1 Blitar yang berfokus pada situs responsif, bersih, dan fungsional untuk kebutuhan industri maupun PKL.</p>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="#proyek" class="btn btn-accent">Lihat proyek</a>
+              <a href="#kontak" class="btn btn-ghost">Hubungi saya</a>
+              <a data-link="cv" href="#" class="btn btn-ghost" target="_blank" rel="noopener noreferrer" hidden><i class="bi bi-download me-1" aria-hidden="true"></i>Unduh CV</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5"><div class="tile photo h-100"><img src="img/image.png" alt="Foto Fabiano Putra Pratama" width="600" height="600" fetchpriority="high" decoding="async"></div></div>
+        <div class="col-6 col-md-4"><div class="tile h-100"><p class="tile-label">Sekolah</p><p class="tile-big">SMKN 1 Blitar</p></div></div>
+        <div class="col-6 col-md-4"><div class="tile h-100"><p class="tile-label">Jurusan</p><p class="tile-big">TKJ</p></div></div>
+        <div class="col-12 col-md-4"><div class="tile h-100"><p class="tile-label">Fokus</p><p class="tile-big">Web &amp; Jaringan</p></div></div>
+      </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section id="pendidikan" class="block reveal" aria-labelledby="h-pendidikan">
+      <h2 class="title" id="h-pendidikan">Riwayat pendidikan</h2>
+      <ol class="timeline list-unstyled mb-0">
+        <li>
+          <article class="tile edu">
+            <img src="img/WhatsApp Image 2026-11-12 at 09.36.45.jpeg" alt="Gedung SMKN 1 Blitar" width="400" height="300" loading="lazy" decoding="async">
+            <div><span class="chip chip-accent">2025 &ndash; sekarang</span><h3>SMKN 1 Blitar</h3><p class="fw-semibold mb-2">Teknik Komputer dan Jaringan (TKJ)</p><p class="muted mb-0">Mempelajari pemrograman web, pemrograman berorientasi objek (Java), basis data, dan pengembangan perangkat lunak.</p></div>
+          </article>
+        </li>
+        <li>
+          <article class="tile edu">
+            <img src="img/smepda.jpg" alt="Gedung SMPN 2 Kota Blitar" width="400" height="300" loading="lazy" decoding="async">
+            <div><span class="chip">2022 &ndash; 2025</span><h3>SMPN 2 Kota Blitar</h3><p class="fw-semibold mb-2">Pendidikan menengah pertama</p><p class="muted mb-0">Aktif di kegiatan ekstrakurikuler dan mulai mendalami dasar komputer serta logika pemrograman.</p></div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="keahlian" class="block reveal" aria-labelledby="h-keahlian">
+      <h2 class="title" id="h-keahlian">Keahlian teknis</h2>
+      <div class="row g-3">
+        <div class="col-md-7"><div class="tile skill h-100"><i class="bi bi-code-slash" aria-hidden="true"></i><h3>HTML5 &amp; CSS3</h3><p>Struktur semantik, Flexbox, Grid, dan desain responsif dengan Bootstrap.</p></div></div>
+        <div class="col-md-5"><div class="tile skill h-100"><i class="bi bi-filetype-js" aria-hidden="true"></i><h3>JavaScript</h3><p>Manipulasi DOM, event handling, dan logika interaktif.</p></div></div>
+        <div class="col-md-4"><div class="tile skill h-100"><i class="bi bi-cup-hot" aria-hidden="true"></i><h3>Java OOP</h3><p>Objek, kelas, dan struktur data dasar.</p></div></div>
+        <div class="col-md-4"><div class="tile skill h-100"><i class="bi bi-diagram-3" aria-hidden="true"></i><h3>Jaringan komputer</h3><p>Topologi LAN, routing, dan simulasi Packet Tracer.</p></div></div>
+        <div class="col-md-4"><div class="tile skill h-100"><i class="bi bi-github" aria-hidden="true"></i><h3>Git &amp; GitHub</h3><p>Version control dan deployment situs statis.</p></div></div>
+      </div>
+    </section>
+
+    <!-- Piagam -->
+    <section id="piagam" class="block reveal" aria-labelledby="h-piagam">
+      <h2 class="title" id="h-piagam">Piagam &amp; sertifikat</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <article class="tile cert h-100">
+            <button type="button" class="cert-btn" data-img="img/WhatsApp Image 2026-11-13 at 09.18.17.jpeg" data-title="Sertifikat Pondok Ramadan APIS" aria-label="Perbesar Sertifikat Pondok Ramadan APIS" aria-haspopup="dialog"><img src="img/WhatsApp Image 2026-11-13 at 09.18.17.jpeg" alt="Sertifikat Pondok Ramadan APIS" width="600" height="400" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="p-4"><span class="chip">2026</span><h3>Pondok Ramadan APIS</h3><p class="muted mb-0">Sertifikat kelulusan pondok Ramadan kilat tahun 2026 untuk siswa kelas X SMK.</p><button type="button" class="like-btn mt-3" data-like="cert-1" aria-pressed="false" aria-label="Suka piagam ini"><span class="like-emoji" aria-hidden="true">👍</span> <span class="like-text">Suka</span> <span class="like-count" aria-live="polite">0</span></button></div>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="tile cert h-100">
+            <button type="button" class="cert-btn" data-img="img/Sertifikat ukk smk.jpeg" data-title="Sertifikat UKK SMK" aria-label="Perbesar Sertifikat UKK SMK" aria-haspopup="dialog"><img src="img/Sertifikat ukk smk.jpeg" alt="Sertifikat UKK SMK" width="600" height="400" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="p-4"><span class="chip">2026</span><h3>UKK SMK</h3><p class="muted mb-0">Bukti resmi pengakuan kompetensi keahlian sesuai standar Dunia Usaha dan Dunia Industri (DUDI).</p><button type="button" class="like-btn mt-3" data-like="cert-2" aria-pressed="false" aria-label="Suka piagam ini"><span class="like-emoji" aria-hidden="true">👍</span> <span class="like-text">Suka</span> <span class="like-count" aria-live="polite">0</span></button></div>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="tile cert h-100">
+            <button type="button" class="cert-btn" data-img="img/sertifikat-atas-indonesia.jpeg" data-title="Piagam Pelantikan dan Pertemuan Anggota ATAS Indonesia" aria-label="Perbesar Piagam Pelantikan dan Pertemuan Anggota ATAS Indonesia" aria-haspopup="dialog"><img src="img/sertifikat-atas-indonesia.jpeg" alt="Piagam Pelantikan dan Pertemuan Anggota ATAS Indonesia" width="600" height="400" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="p-4"><span class="chip">2024</span><h3>Pelantikan Anggota ATAS Indonesia</h3><p class="muted mb-0">Piagam pelantikan dan pertemuan anggota ATAS (Association of Top Achiever Scouts) Indonesia, 3 November 2024 di Malang. ATAS adalah wadah resmi di bawah Kwarnas Gerakan Pramuka dan organisasi kepanduan dunia (WOSM), sekaligus bukti pengakuan keanggotaan pramuka internasional.</p><button type="button" class="like-btn mt-3" data-like="cert-3" aria-pressed="false" aria-label="Suka piagam ini"><span class="like-emoji" aria-hidden="true">👍</span> <span class="like-text">Suka</span> <span class="like-count" aria-live="polite">0</span></button></div>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="tile cert h-100">
+            <button type="button" class="cert-btn" data-img="img/piagam-garuda-jatim-2024.jpeg" data-title="Piagam Penghargaan Peserta Perkemahan Pramuka Garuda 2024" aria-label="Perbesar Piagam Penghargaan Peserta Perkemahan Pramuka Garuda 2024" aria-haspopup="dialog"><img src="img/piagam-garuda-jatim-2024.jpeg" alt="Piagam Penghargaan Peserta Perkemahan Pramuka Garuda 2024" width="600" height="400" loading="lazy" decoding="async"><span class="zoom" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span></button>
+            <div class="p-4"><span class="chip">2024</span><h3>Peserta Perkemahan Pramuka Garuda Jatim</h3><p class="muted mb-0">Piagam penghargaan dari Kwartir Daerah Gerakan Pramuka Jawa Timur sebagai peserta Perkemahan Pramuka Garuda 2024 golongan Penggalang, mewakili Kwarcab Kota Blitar. Kegiatan diselenggarakan pada 2–5 November 2024 di Bumi Perkemahan Coban Rondo, Kabupaten Malang.</p><button type="button" class="like-btn mt-3" data-like="cert-4" aria-pressed="false" aria-label="Suka piagam ini"><span class="like-emoji" aria-hidden="true">👍</span> <span class="like-text">Suka</span> <span class="like-count" aria-live="polite">0</span></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="block reveal" aria-labelledby="h-proyek">
+      <h2 class="title" id="h-proyek">Proyek pilihan saya</h2>
+      <div class="plist">
+        <article class="proj">
+          <img class="proj-thumb" src="img/proyek-kasir.png" alt="Tampilan Aplikasi Kasir Fabiano dengan formulir nama pembeli, nama barang, harga, dan jumlah" width="1920" height="1080" loading="lazy" decoding="async">
+          <div class="proj-body"><h3>Aplikasi Kasir Sederhana</h3><p>Program konsol dengan OOP multi-class untuk menghitung transaksi dan stok barang.</p>
+            <a data-link="proyekKasir" href="#" class="proj-link" target="_blank" rel="noopener noreferrer" hidden>Lihat kode <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+          <div class="tags"><span class="chip">Java</span><span class="chip">OOP</span></div>
+        </article>
+        <article class="proj">
+          <img class="proj-thumb" src="img/proyek-topologi.png" alt="Topologi jaringan di Cisco Packet Tracer: dua switch, enam PC, dan satu router" width="444" height="217" loading="lazy" decoding="async">
+          <div class="proj-body"><h3>Simulasi Topologi Jaringan</h3><p>Rancangan jaringan lokal dan routing antar-segmen di Cisco Packet Tracer.</p>
+            <a data-link="proyekJaringan" href="#" class="proj-link" target="_blank" rel="noopener noreferrer" hidden>Lihat berkas <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+          <div class="tags"><span class="chip">Networking</span><span class="chip">Packet Tracer</span></div>
+        </article>
+        <article class="proj">
+          <img class="proj-thumb" src="img/proyek-portofolio.png" alt="Contoh referensi desain portofolio dari situs Dribbble" width="1893" height="923" loading="lazy" decoding="async">
+          <div class="proj-body"><h3>Website Portofolio Pribadi</h3><p>Situs responsif dengan mode gelap/terang, pratinjau piagam, dan validasi formulir.</p>
+            <a data-link="proyekPortofolio" href="#" class="proj-link" target="_blank" rel="noopener noreferrer" hidden>Lihat kode <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div>
+          <div class="tags"><span class="chip">Bootstrap</span><span class="chip">JavaScript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="block reveal" aria-labelledby="h-kontak">
+      <div class="tile tile-lg contact">
+        <h2 class="title mb-2" id="h-kontak">Tulis pesan</h2>
+        <p class="muted mb-4">Punya masukan atau saran? Tulis pesan singkat, saya akan membalasnya.</p>
+        <form id="contactForm" novalidate>
+          <!-- Kolom jebakan untuk bot; manusia tidak melihatnya -->
+          <div class="hp" aria-hidden="true"><label>Jangan diisi<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="nama" class="form-label">Nama</label><input type="text" class="form-control" id="nama" name="nama" required minlength="2" maxlength="80" autocomplete="name"><div class="invalid-feedback">Isi nama minimal 2 huruf.</div></div>
+            <div class="col-md-6"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" name="email" required maxlength="120" autocomplete="email" inputmode="email"><div class="invalid-feedback">Masukkan alamat email yang valid.</div></div>
+            <div class="col-12">
+              <label for="pesan" class="form-label d-flex justify-content-between">Pesan <span class="counter" id="pesanCount" aria-hidden="true">0/600</span></label>
+              <textarea class="form-control" id="pesan" name="pesan" rows="4" required minlength="10" maxlength="600"></textarea>
+              <div class="invalid-feedback">Tulis pesan minimal 10 karakter.</div>
+            </div>
+            <div class="col-12"><button type="submit" class="btn btn-accent btn-lg" id="submitBtn"><span class="btn-label">Kirim pesan</span><span class="spinner-border spinner-border-sm ms-2 d-none" aria-hidden="true"></span></button></div>
+          </div>
+          <div id="formStatus" class="alert mt-3 mb-0 d-none" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <!-- Info terkini -->
+      <div class="tile mt-4" id="info-terkini">
+        <span class="chip chip-accent"><i class="bi bi-broadcast me-1" aria-hidden="true"></i>Info terkini</span>
+        <h3 class="h5 mt-3 mb-2">Aktif di Pramuka</h3>
+        <p class="mb-2">Fabiano Putra tercatat aktif dalam 2 organisasi salah satunya kepramukaan sebagai <strong>Pramuka Garuda Penggalang</strong> di Kota Blitar.</p>
+        <p class="muted mb-0"><i class="bi bi-calendar-event me-1" aria-hidden="true"></i>Periode: 2024 &ndash; akhir 2025</p>
+      </div>
+      <footer class="foot"><span>&copy; <span id=>Dibuat</span> Fabiano putra, SMKN 1 Blitar.</span><a href="#tentang">Kembali ke atas</a></footer>
+    </section>
+  </main>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas" hidden><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Modal piagam -->
+  <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h5" id="certTitle"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+      <div class="modal-body text-center position-relative" id="certBody">
+        <img id="certImg" class="img-fluid rounded" alt="">
+        <button type="button" class="gal-nav gal-prev" id="certPrev" aria-label="Sertifikat sebelumnya"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" class="gal-nav gal-next" id="certNext" aria-label="Sertifikat berikutnya"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <div class="modal-footer justify-content-center py-2"><span class="muted small" id="certCounter" aria-live="polite"></span></div>
+    </div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
